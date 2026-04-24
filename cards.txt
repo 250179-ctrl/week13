@@ -1,0 +1,5 @@
+What is Java?|Programming language
+What is OOP?|Object Oriented Programming
+What is class?|Blueprint
+What is object?|Instance of class
+What is JVM?|Java Virtual Machine
